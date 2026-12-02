@@ -3,18 +3,39 @@ layout: default
 title: MC635708-Ding Huiyuan
 ---
 
-[Overview](#project-showcase) · [Methods](#analysis-methods) · [Findings](#main-finding) · [Limitations](#limitations) · [Code and evidence](#explore-the-work)
+[Semester project](#population-ageing-and-facility-provision-in-macao) · [Tourism analysis](#project-showcase) · [Peer review](#peer-review-and-improvement)
 
 ## About me
 
-I am Ding Huiyuan, a student taking CISC7204 Data Science and Data Visualization. This portfolio presents my ongoing coursework project and the Python analysis used to explore a real research question.
+I am Ding Huiyuan, a student taking CISC7204 Data Science and Data Visualization. This portfolio presents two studies of Macao: a semester team project on ageing and facility provision and a coursework analysis of tourism and hotel occupancy.
 
 ## Technical skills demonstrated
 
 - **Python and pandas:** reading CSV data, handling dates, aligning monthly observations, and validating data quality.
-- **NumPy:** numerical analysis and a descriptive fitted line.
+- **Spatial data preparation:** harmonizing statistical zones, matching facilities to zones, and validating counts.
+- **NumPy and SciPy:** numerical analysis, correlation and sensitivity checks.
 - **Matplotlib:** readable time-series, scatter, and comparison charts.
 - **Data communication:** documenting sources, explaining findings, and distinguishing association from causation.
+
+## Population Ageing and Facility Provision in Macao
+
+**Semester project · Class M, Team 01 · Completed**
+
+**Research question.** Across Macao's 23 land statistical zones, how does the share of residents aged 65 and over relate to the provision of elderly services, pharmacies, clinics and parks?
+
+**My contribution.** As the team analyst, I acquired and validated official data, harmonized the statistical zones, matched facility records to zones, and calculated indicators and exploratory correlations. The study is shared work by Team 01. The public repository reproduces the main comparison using a zone-level summary.
+
+![Scatter plot comparing the share of residents aged 65 and over with facilities per square kilometre in 23 zones.](assets/semester-project/area_density.png)
+
+*Facilities per km² showed a moderate positive association with older residents' share (Pearson r = 0.411, p = 0.0514). Each point represents one statistical zone.*
+
+![Scatter plot comparing the share of residents aged 65 and over with facilities per 1,000 older residents in 23 zones.](assets/semester-project/supply_per_1000.png)
+
+*Facilities per 1,000 residents aged 65 and over showed little linear association with older residents' share (Pearson r = −0.042, p = 0.8484).*
+
+**Limitations.** The census describes the 2021 population and the facility records were retrieved in 2026. Counts do not capture facility capacity or walking routes. Nearby zones can also have related values, so the correlation tests should be interpreted cautiously.
+
+[View the semester project repository, data sources and reproduction instructions](https://github.com/DingHuiyuan-MC635708/data-science-project/tree/main/semester-project)
 
 ## Project showcase
 
