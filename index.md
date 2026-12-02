@@ -3,7 +3,7 @@ layout: default
 title: MC635708-Ding Huiyuan
 ---
 
-[Semester project](#population-ageing-and-facility-provision-in-macao) · [Tourism analysis](#project-showcase) · [Peer review](#peer-review-and-improvement)
+[Semester project](#population-ageing-and-facility-provision-in-macao) · [Tourism analysis](#project-showcase) · [Selected coursework](#selected-coursework) · [Peer review](#peer-review-and-improvement)
 
 ## About me
 
@@ -98,6 +98,26 @@ The original CISC7204 Assignment 01 proposal is a pair project by **Ding Huiyuan
 The data source is [DSEC's Time Series Database](https://www.dsec.gov.mo/ts/), indicators 14023 and 13005. [DSEC's Tourism Statistics publication](https://www.dsec.gov.mo/getAttachment/499c7a1c-4b70-439e-a650-268f33dc0d27/E_TUR_FR_2025_Q4.aspx) permits reproduction of the statistical data when the source is quoted. No personal visitor or hotel records are published. Historical values can be revised; this analysis consistently uses its retained official snapshot.
 
 [AI assistance record](https://github.com/DingHuiyuan-MC635708/data-science-project/blob/main/AI_USAGE.md)
+
+## Selected Coursework
+
+### How multiple tests inflate false positives
+
+In 100,000 simulated studies, I compared the probability of at least one false positive across different numbers of independent tests. With 20 tests at the 5% threshold, the theoretical probability was 64.2%. Bonferroni adjustment brought it to 4.9%.
+
+![Graph showing unadjusted false-positive risk increasing to near 100% and the adjusted risk staying near 5%.](assets/coursework/false_positive_risk.png)
+
+[Read the multiple-testing notebook](https://github.com/DingHuiyuan-MC635708/data-science-project/blob/main/coursework/multiple-testing/analysis.ipynb)
+
+### London and England house prices, 1995–2019
+
+After checking that both monthly price series were complete, I compared annual averages and the ratio between them. London's price estimate rose from 1.40 times the England estimate in 1995 to 1.91 times in 2019.
+
+![Two panels showing annual nominal house prices for London and England and the ratio between them from 1995 to 2019.](assets/coursework/london_england_prices.png)
+
+Contains HM Land Registry data © Crown copyright and database right 2020. This data is licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+
+[Read the housing notebook](https://github.com/DingHuiyuan-MC635708/data-science-project/blob/main/coursework/london-housing/analysis.ipynb) · [View data sources and run instructions](https://github.com/DingHuiyuan-MC635708/data-science-project/tree/main/coursework)
 
 ## Peer review and improvement
 
